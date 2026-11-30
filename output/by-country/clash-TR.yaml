@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 IE 01 - wqrhwp
+- name: 🇹🇷 土耳其 (Turkey) 01 - wqrhwp
   type: ss
-  server: 20.238.51.38
-  port: 443
+  server: 107.181.155.27
+  port: 2089
   cipher: chacha20-ietf-poly1305
-  password: i7Tu4lelgmoMDEVd
+  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
   udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 IE 01 - wqrhwp
+  - 🇹🇷 土耳其 (Turkey) 01 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 IE 01 - wqrhwp
+  - 🇹🇷 土耳其 (Turkey) 01 - wqrhwp
 rules:
 - MATCH,PROXIES
