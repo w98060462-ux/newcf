@@ -6,14 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 CZ 01 - wqrhwp"
+        "🇳🇱 荷兰 (Netherlands) 01 (家宽) - wqrhwp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 CZ 01 - wqrhwp"
+        "🇳🇱 荷兰 (Netherlands) 01 (家宽) - wqrhwp"
       ],
       "url": "https://www.google.com/generate_204"
     },
