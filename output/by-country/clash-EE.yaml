@@ -4,31 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇿 KZ 01 - wqrhwp
+- name: 🇪🇪 EE 01 - wqrhwp
   type: vless
-  server: 38.107.234.57
+  server: 82.47.22.201
   port: 8443
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 3h-kazakhstan1.09vpn.com
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
+  reality-opts:
+    public-key: B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI
+  servername: ee.aksay.pro
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇿 KZ 01 - wqrhwp
+  - 🇪🇪 EE 01 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇿 KZ 01 - wqrhwp
+  - 🇪🇪 EE 01 - wqrhwp
 rules:
 - MATCH,PROXIES
