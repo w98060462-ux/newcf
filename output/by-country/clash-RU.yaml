@@ -23,32 +23,6 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - wqrhwp
-  type: vless
-  server: 95.81.123.150
-  port: 8443
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-  servername: make-academy.ru
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 04 - wqrhwp
-  type: vless
-  server: 5.23.53.44
-  port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: baza221.wba-pn.ru
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 5.23.53.44
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,8 +30,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - wqrhwp
   - 🇷🇺 俄罗斯 (Russia) 02 - wqrhwp
-  - 🇷🇺 俄罗斯 (Russia) 03 - wqrhwp
-  - 🇷🇺 俄罗斯 (Russia) 04 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -65,7 +37,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - wqrhwp
   - 🇷🇺 俄罗斯 (Russia) 02 - wqrhwp
-  - 🇷🇺 俄罗斯 (Russia) 03 - wqrhwp
-  - 🇷🇺 俄罗斯 (Russia) 04 - wqrhwp
 rules:
 - MATCH,PROXIES

@@ -5,18 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - wqrhwp
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: ss
+  server: 211.233.33.228
+  port: 8388
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 02 - wqrhwp
   type: vless
   server: 152.69.226.63
@@ -32,32 +26,18 @@ proxies:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 03 - wqrhwp
   type: vless
-  server: 151.245.106.49
-  port: 2053
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇰🇷 韩国 (South Korea) 04 - wqrhwp
-  type: vmess
-  server: 161.118.136.62
-  port: 23620
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: ''
+    path: /
     headers:
-      Host: ''
-- name: 🇰🇷 韩国 (South Korea) 05 - wqrhwp
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 04 - wqrhwp
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -70,21 +50,30 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 06 - wqrhwp
-  type: vmess
-  server: 161.118.136.62
-  port: 23620
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
+- name: 🇰🇷 韩国 (South Korea) 05 - wqrhwp
+  type: vless
+  server: 151.245.106.49
+  port: 2053
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+  servername: www.cloudflare.com
+  client-fingerprint: ios
+- name: 🇰🇷 韩国 (South Korea) 06 - wqrhwp
+  type: vless
+  server: 151.245.106.49
+  port: 2053
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+  servername: www.cloudflare.com
+  client-fingerprint: safari
 - name: 🇰🇷 韩国 (South Korea) 07 - wqrhwp
   type: vless
   server: 151.245.106.49
@@ -122,22 +111,10 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: ''
+    path: /
     headers:
-      Host: ''
+      Host: 161.118.136.62
 - name: 🇰🇷 韩国 (South Korea) 10 - wqrhwp
-  type: vless
-  server: 151.245.106.49
-  port: 2053
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 11 - wqrhwp
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -150,13 +127,31 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 12 - wqrhwp
-  type: ss
-  server: 211.233.33.228
-  port: 8388
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
+- name: 🇰🇷 韩国 (South Korea) 11 - wqrhwp
+  type: vless
+  server: 151.245.106.49
+  port: 2053
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 (South Korea) 12 - wqrhwp
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 13 - wqrhwp
   type: vless
   server: 152.69.226.63
@@ -220,32 +215,7 @@ proxies:
   reality-opts:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
   servername: www.cloudflare.com
-  client-fingerprint: ios
-- name: 🇰🇷 韩国 (South Korea) 18 - wqrhwp
-  type: vless
-  server: 151.245.106.49
-  port: 2053
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-  servername: www.cloudflare.com
-  client-fingerprint: edge
-- name: 🇰🇷 韩国 (South Korea) 19 - wqrhwp
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -268,8 +238,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 15 - wqrhwp
   - 🇰🇷 韩国 (South Korea) 16 - wqrhwp
   - 🇰🇷 韩国 (South Korea) 17 - wqrhwp
-  - 🇰🇷 韩国 (South Korea) 18 - wqrhwp
-  - 🇰🇷 韩国 (South Korea) 19 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -292,7 +260,5 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 15 - wqrhwp
   - 🇰🇷 韩国 (South Korea) 16 - wqrhwp
   - 🇰🇷 韩国 (South Korea) 17 - wqrhwp
-  - 🇰🇷 韩国 (South Korea) 18 - wqrhwp
-  - 🇰🇷 韩国 (South Korea) 19 - wqrhwp
 rules:
 - MATCH,PROXIES
