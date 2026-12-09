@@ -32,14 +32,14 @@ proxies:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 03 - wqrhwp
   type: ss
-  server: 89.125.151.127
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 04 - wqrhwp
   type: ss
-  server: 151.241.19.36
+  server: 151.241.19.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -59,7 +59,7 @@ proxies:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 06 - wqrhwp
   type: ss
-  server: 151.241.19.29
+  server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -90,20 +90,6 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 09 - wqrhwp
-  type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 10 - wqrhwp
-  type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -117,8 +103,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 06 - wqrhwp
   - 🇦🇪 阿联酋 (UAE) 07 - wqrhwp
   - 🇦🇪 阿联酋 (UAE) 08 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 09 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 10 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -132,7 +116,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 06 - wqrhwp
   - 🇦🇪 阿联酋 (UAE) 07 - wqrhwp
   - 🇦🇪 阿联酋 (UAE) 08 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 09 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 10 - wqrhwp
 rules:
 - MATCH,PROXIES
