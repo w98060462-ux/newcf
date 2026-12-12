@@ -6,18 +6,6 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - wqrhwp
   type: vless
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 02 - wqrhwp
-  type: vless
   server: 185.178.208.167
   port: 443
   uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
@@ -36,13 +24,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - wqrhwp
-  - 🇷🇺 俄罗斯 (Russia) 02 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - wqrhwp
-  - 🇷🇺 俄罗斯 (Russia) 02 - wqrhwp
 rules:
 - MATCH,PROXIES
