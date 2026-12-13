@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇷 BR 01 - wqrhwp"
+        "🇧🇷 BR 01 - wqrhwp",
+        "🇧🇷 BR 02 - wqrhwp",
+        "🇧🇷 BR 03 - wqrhwp",
+        "🇧🇷 BR 04 - wqrhwp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇷 BR 01 - wqrhwp"
+        "🇧🇷 BR 01 - wqrhwp",
+        "🇧🇷 BR 02 - wqrhwp",
+        "🇧🇷 BR 03 - wqrhwp",
+        "🇧🇷 BR 04 - wqrhwp"
       ],
       "url": "https://www.google.com/generate_204"
     },
