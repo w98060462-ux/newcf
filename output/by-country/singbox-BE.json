@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇪 BE 01 - wqrhwp",
+        "🇧🇪 BE 02 - wqrhwp",
+        "🇧🇪 BE 03 - wqrhwp",
+        "🇧🇪 BE 04 - wqrhwp",
+        "🇧🇪 BE 05 - wqrhwp",
+        "🇧🇪 BE 06 - wqrhwp",
+        "🇧🇪 BE 07 - wqrhwp",
+        "🇧🇪 BE 08 - wqrhwp",
+        "🇧🇪 BE 09 - wqrhwp",
+        "🇧🇪 BE 10 - wqrhwp",
+        "🇧🇪 BE 11 - wqrhwp",
+        "🇧🇪 BE 12 - wqrhwp",
+        "🇧🇪 BE 13 - wqrhwp",
+        "🇧🇪 BE 14 - wqrhwp",
+        "🇧🇪 BE 15 - wqrhwp",
+        "🇧🇪 BE 16 - wqrhwp"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇪 BE 01 - wqrhwp",
+        "🇧🇪 BE 02 - wqrhwp",
+        "🇧🇪 BE 03 - wqrhwp",
+        "🇧🇪 BE 04 - wqrhwp",
+        "🇧🇪 BE 05 - wqrhwp",
+        "🇧🇪 BE 06 - wqrhwp",
+        "🇧🇪 BE 07 - wqrhwp",
+        "🇧🇪 BE 08 - wqrhwp",
+        "🇧🇪 BE 09 - wqrhwp",
+        "🇧🇪 BE 10 - wqrhwp",
+        "🇧🇪 BE 11 - wqrhwp",
+        "🇧🇪 BE 12 - wqrhwp",
+        "🇧🇪 BE 13 - wqrhwp",
+        "🇧🇪 BE 14 - wqrhwp",
+        "🇧🇪 BE 15 - wqrhwp",
+        "🇧🇪 BE 16 - wqrhwp"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

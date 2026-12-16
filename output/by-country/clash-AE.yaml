@@ -5,12 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - wqrhwp
-  type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 02 - wqrhwp
   type: vless
   server: 95.174.68.188
@@ -25,120 +31,27 @@ proxies:
     headers:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 03 - wqrhwp
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 04 - wqrhwp
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 05 - wqrhwp
   type: ss
   server: 151.241.19.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇪 阿联酋 (UAE) 04 - wqrhwp
+  type: ss
+  server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 05 - wqrhwp
+  type: ss
+  server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇪 阿联酋 (UAE) 06 - wqrhwp
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 07 - wqrhwp
-  type: vless
-  server: 140.225.209.182
-  port: 2083
-  uuid: 49da9c06-26d4-4927-869a-4ae6c498eb44
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtestmark.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: 140.225.209.182
-- name: 🇦🇪 阿联酋 (UAE) 08 - wqrhwp
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 09 - wqrhwp
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 10 - wqrhwp
-  type: vless
-  server: 140.225.209.182
-  port: 2083
-  uuid: 49da9c06-26d4-4927-869a-4ae6c498eb44
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtestmark.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: 140.225.209.182
-- name: 🇦🇪 阿联酋 (UAE) 11 - wqrhwp
-  type: vless
-  server: 140.225.209.182
-  port: 2083
-  uuid: 49da9c06-26d4-4927-869a-4ae6c498eb44
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtestmark.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: 140.225.209.182
-- name: 🇦🇪 阿联酋 (UAE) 12 - wqrhwp
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -162,12 +75,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 04 - wqrhwp
   - 🇦🇪 阿联酋 (UAE) 05 - wqrhwp
   - 🇦🇪 阿联酋 (UAE) 06 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 07 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 08 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 09 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 10 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 11 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 12 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -179,11 +86,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 04 - wqrhwp
   - 🇦🇪 阿联酋 (UAE) 05 - wqrhwp
   - 🇦🇪 阿联酋 (UAE) 06 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 07 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 08 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 09 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 10 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 11 - wqrhwp
-  - 🇦🇪 阿联酋 (UAE) 12 - wqrhwp
 rules:
 - MATCH,PROXIES

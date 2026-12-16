@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - wqrhwp",
+        "🇳🇵 NP 02 - wqrhwp",
+        "🇳🇵 NP 03 - wqrhwp",
+        "🇳🇵 NP 04 - wqrhwp",
+        "🇳🇵 NP 05 - wqrhwp",
+        "🇳🇵 NP 06 - wqrhwp",
+        "🇳🇵 NP 07 - wqrhwp",
+        "🇳🇵 NP 08 - wqrhwp"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - wqrhwp",
+        "🇳🇵 NP 02 - wqrhwp",
+        "🇳🇵 NP 03 - wqrhwp",
+        "🇳🇵 NP 04 - wqrhwp",
+        "🇳🇵 NP 05 - wqrhwp",
+        "🇳🇵 NP 06 - wqrhwp",
+        "🇳🇵 NP 07 - wqrhwp",
+        "🇳🇵 NP 08 - wqrhwp"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
