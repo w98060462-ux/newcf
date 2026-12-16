@@ -6,16 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - wqrhwp",
-        "🇧🇩 BD 02 - wqrhwp"
+        "🇳🇿 NZ 01 - wqrhwp",
+        "🇳🇿 NZ 02 - wqrhwp",
+        "🇳🇿 NZ 03 - wqrhwp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - wqrhwp",
-        "🇧🇩 BD 02 - wqrhwp"
+        "🇳🇿 NZ 01 - wqrhwp",
+        "🇳🇿 NZ 02 - wqrhwp",
+        "🇳🇿 NZ 03 - wqrhwp"
       ],
       "url": "https://www.google.com/generate_204"
     },

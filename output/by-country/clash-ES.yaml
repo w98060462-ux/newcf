@@ -12,6 +12,17 @@ proxies:
   password: qItG8SueYQcP
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 02 - wqrhwp
+  type: vmess
+  server: 80.174.120.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 80.174.120.17
+- name: 🇪🇸 西班牙 (Spain) 03 - wqrhwp
   type: vless
   server: 212.227.235.66
   port: 2053
@@ -23,6 +34,17 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
   client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 04 - wqrhwp
+  type: vmess
+  server: 80.174.120.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 80.174.120.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,6 +52,8 @@ proxy-groups:
   - AUTO
   - 🇪🇸 西班牙 (Spain) 01 - wqrhwp
   - 🇪🇸 西班牙 (Spain) 02 - wqrhwp
+  - 🇪🇸 西班牙 (Spain) 03 - wqrhwp
+  - 🇪🇸 西班牙 (Spain) 04 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -37,5 +61,7 @@ proxy-groups:
   proxies:
   - 🇪🇸 西班牙 (Spain) 01 - wqrhwp
   - 🇪🇸 西班牙 (Spain) 02 - wqrhwp
+  - 🇪🇸 西班牙 (Spain) 03 - wqrhwp
+  - 🇪🇸 西班牙 (Spain) 04 - wqrhwp
 rules:
 - MATCH,PROXIES

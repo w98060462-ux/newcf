@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - wqrhwp
   type: vmess
-  server: 168.222.66.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 168.222.66.15
-- name: 🇹🇷 土耳其 (Turkey) 02 - wqrhwp
-  type: vmess
   server: 155.103.70.195
   port: 26779
   uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
@@ -25,7 +14,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - wqrhwp
+- name: 🇹🇷 土耳其 (Turkey) 02 - wqrhwp
   type: vmess
   server: 168.222.66.15
   port: 11371
@@ -35,7 +24,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 168.222.66.15
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 03 - wqrhwp
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 168.222.66.17
 - name: 🇹🇷 土耳其 (Turkey) 04 - wqrhwp
   type: vmess
   server: 168.222.66.15
@@ -49,26 +49,15 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 05 - wqrhwp
   type: vmess
-  server: 168.222.66.15
-  port: 11371
+  server: 168.222.66.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 06 - wqrhwp
-  type: vmess
-  server: 168.222.66.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: 168.222.66.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -79,7 +68,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 03 - wqrhwp
   - 🇹🇷 土耳其 (Turkey) 04 - wqrhwp
   - 🇹🇷 土耳其 (Turkey) 05 - wqrhwp
-  - 🇹🇷 土耳其 (Turkey) 06 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -90,6 +78,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 03 - wqrhwp
   - 🇹🇷 土耳其 (Turkey) 04 - wqrhwp
   - 🇹🇷 土耳其 (Turkey) 05 - wqrhwp
-  - 🇹🇷 土耳其 (Turkey) 06 - wqrhwp
 rules:
 - MATCH,PROXIES

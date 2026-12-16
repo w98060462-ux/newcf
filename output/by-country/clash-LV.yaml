@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - wqrhwp
   type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 02 - wqrhwp
-  type: vmess
   server: 87.82.206.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,6 +15,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇻 LV 02 - wqrhwp
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
 - name: 🇱🇻 LV 03 - wqrhwp
   type: vmess
   server: 87.82.206.17
@@ -36,85 +36,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.17
+  servername: ''
 - name: 🇱🇻 LV 04 - wqrhwp
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 05 - wqrhwp
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 06 - wqrhwp
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 07 - wqrhwp
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 08 - wqrhwp
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 09 - wqrhwp
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 10 - wqrhwp
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 11 - wqrhwp
   type: vmess
   server: 87.82.206.17
   port: 1270
@@ -134,13 +57,6 @@ proxy-groups:
   - 🇱🇻 LV 02 - wqrhwp
   - 🇱🇻 LV 03 - wqrhwp
   - 🇱🇻 LV 04 - wqrhwp
-  - 🇱🇻 LV 05 - wqrhwp
-  - 🇱🇻 LV 06 - wqrhwp
-  - 🇱🇻 LV 07 - wqrhwp
-  - 🇱🇻 LV 08 - wqrhwp
-  - 🇱🇻 LV 09 - wqrhwp
-  - 🇱🇻 LV 10 - wqrhwp
-  - 🇱🇻 LV 11 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -150,12 +66,5 @@ proxy-groups:
   - 🇱🇻 LV 02 - wqrhwp
   - 🇱🇻 LV 03 - wqrhwp
   - 🇱🇻 LV 04 - wqrhwp
-  - 🇱🇻 LV 05 - wqrhwp
-  - 🇱🇻 LV 06 - wqrhwp
-  - 🇱🇻 LV 07 - wqrhwp
-  - 🇱🇻 LV 08 - wqrhwp
-  - 🇱🇻 LV 09 - wqrhwp
-  - 🇱🇻 LV 10 - wqrhwp
-  - 🇱🇻 LV 11 - wqrhwp
 rules:
 - MATCH,PROXIES
