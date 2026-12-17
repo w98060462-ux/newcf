@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - wqrhwp
   type: vless
-  server: 104.16.10.56
+  server: 104.16.10.9
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -20,7 +20,20 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - wqrhwp
   type: vless
-  server: 104.16.10.9
+  server: 104.24.196.20
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🌐 其他地区 (Other) 03 - wqrhwp
+  type: vless
+  server: 104.16.10.56
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -32,9 +45,9 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - wqrhwp
+- name: 🌐 其他地区 (Other) 04 - wqrhwp
   type: vless
-  server: 104.21.0.1
+  server: 172.67.156.147
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -54,6 +67,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - wqrhwp
   - 🌐 其他地区 (Other) 02 - wqrhwp
   - 🌐 其他地区 (Other) 03 - wqrhwp
+  - 🌐 其他地区 (Other) 04 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +76,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - wqrhwp
   - 🌐 其他地区 (Other) 02 - wqrhwp
   - 🌐 其他地区 (Other) 03 - wqrhwp
+  - 🌐 其他地区 (Other) 04 - wqrhwp
 rules:
 - MATCH,PROXIES
