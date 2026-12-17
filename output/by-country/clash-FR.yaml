@@ -5,40 +5,68 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - wqrhwp
-  type: vless
-  server: 54.37.136.194
-  port: 2053
-  uuid: 9958519e-fd0b-4e73-8169-68d807f35c69
+  type: vmess
+  server: 91.134.35.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
-  servername: www.apple.com
-  client-fingerprint: random
+  servername: 91.134.35.106
 - name: 🇫🇷 法国 (France) 02 - wqrhwp
-  type: vless
-  server: 45.80.215.8
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 03 - wqrhwp
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kuruish.org
-- name: 🇫🇷 法国 (France) 03 - wqrhwp
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
+  servername: xmfhlpy.com
 - name: 🇫🇷 法国 (France) 04 - wqrhwp
+  type: vmess
+  server: 167.17.64.54
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 05 - wqrhwp
+  type: vmess
+  server: 91.134.35.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.134.35.106
+- name: 🇫🇷 法国 (France) 06 - wqrhwp
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 07 - wqrhwp
   type: vless
   server: 54.37.136.194
   port: 2053
@@ -50,16 +78,43 @@ proxies:
     public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 05 - wqrhwp
+- name: 🇫🇷 法国 (France) 08 - wqrhwp
   type: ss
-  server: 23.162.152.22
+  server: 167.17.64.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 06 - wqrhwp
+- name: 🇫🇷 法国 (France) 09 - wqrhwp
+  type: vless
+  server: 45.80.215.8
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇫🇷 法国 (France) 10 - wqrhwp
   type: vmess
-  server: 167.17.64.54
+  server: 172.99.189.60
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 11 - wqrhwp
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 12 - wqrhwp
+  type: vmess
+  server: 46.105.222.155
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,9 +123,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 07 - wqrhwp
+- name: 🇫🇷 法国 (France) 13 - wqrhwp
   type: vmess
-  server: 38.109.228.102
+  server: 46.105.222.155
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -78,10 +133,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 08 - wqrhwp
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 14 - wqrhwp
+  type: ss
+  server: 167.17.64.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 15 - wqrhwp
   type: vmess
-  server: 91.134.35.19
+  server: 91.134.35.39
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -89,66 +151,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 09 - wqrhwp
-  type: vmess
-  server: 91.134.54.237
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 10 - wqrhwp
-  type: ss
-  server: 167.17.64.128
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 11 - wqrhwp
-  type: ss
-  server: 167.17.64.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 12 - wqrhwp
-  type: ss
-  server: 79.137.99.183
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 13 - wqrhwp
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 14 - wqrhwp
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 15 - wqrhwp
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
+  servername: 91.134.35.39
 - name: 🇫🇷 法国 (France) 16 - wqrhwp
   type: ss
   server: 172.99.189.142
@@ -157,16 +160,19 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 17 - wqrhwp
-  type: vmess
-  server: 167.17.64.54
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 162.159.152.4
+  port: 443
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: rayan-007.maxima.dpdns.org
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rayan-007.maxima.dpdns.org
 - name: 🇫🇷 法国 (France) 18 - wqrhwp
   type: vless
   server: ov-france1.09vpn.com
@@ -182,7 +188,7 @@ proxies:
       Host: ov-france1.09vpn.com
 - name: 🇫🇷 法国 (France) 19 - wqrhwp
   type: vmess
-  server: 162.19.82.57
+  server: 91.134.54.237
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -190,10 +196,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 91.134.54.237
 - name: 🇫🇷 法国 (France) 20 - wqrhwp
   type: ss
-  server: 38.109.228.110
+  server: 167.17.64.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -208,10 +214,62 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇫🇷 法国 (France) 22 - wqrhwp
+  type: ss
+  server: 79.137.99.183
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 23 - wqrhwp
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇫🇷 法国 (France) 24 - wqrhwp
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇫🇷 法国 (France) 25 - wqrhwp
+  type: vless
+  server: 54.37.136.194
+  port: 2053
+  uuid: 9958519e-fd0b-4e73-8169-68d807f35c69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇫🇷 法国 (France) 26 - wqrhwp
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 27 - wqrhwp
   type: vmess
-  server: 46.105.222.156
+  server: 167.17.64.54
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -220,10 +278,68 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 23 - wqrhwp
+- name: 🇫🇷 法国 (France) 28 - wqrhwp
   type: vmess
-  server: 38.109.228.232
+  server: 91.134.35.39
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.134.35.39
+- name: 🇫🇷 法国 (France) 29 - wqrhwp
+  type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 30 - wqrhwp
+  type: vmess
+  server: 91.134.54.237
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.134.54.237
+- name: 🇫🇷 法国 (France) 31 - wqrhwp
+  type: ss
+  server: 23.162.152.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: 🇫🇷 法国 (France) 32 - wqrhwp
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 33 - wqrhwp
+  type: vmess
+  server: 79.137.99.183
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 34 - wqrhwp
+  type: vmess
+  server: 91.134.35.19
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -231,17 +347,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 24 - wqrhwp
-  type: vmess
-  server: 172.99.189.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -271,6 +376,16 @@ proxy-groups:
   - 🇫🇷 法国 (France) 22 - wqrhwp
   - 🇫🇷 法国 (France) 23 - wqrhwp
   - 🇫🇷 法国 (France) 24 - wqrhwp
+  - 🇫🇷 法国 (France) 25 - wqrhwp
+  - 🇫🇷 法国 (France) 26 - wqrhwp
+  - 🇫🇷 法国 (France) 27 - wqrhwp
+  - 🇫🇷 法国 (France) 28 - wqrhwp
+  - 🇫🇷 法国 (France) 29 - wqrhwp
+  - 🇫🇷 法国 (France) 30 - wqrhwp
+  - 🇫🇷 法国 (France) 31 - wqrhwp
+  - 🇫🇷 法国 (France) 32 - wqrhwp
+  - 🇫🇷 法国 (France) 33 - wqrhwp
+  - 🇫🇷 法国 (France) 34 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -300,5 +415,15 @@ proxy-groups:
   - 🇫🇷 法国 (France) 22 - wqrhwp
   - 🇫🇷 法国 (France) 23 - wqrhwp
   - 🇫🇷 法国 (France) 24 - wqrhwp
+  - 🇫🇷 法国 (France) 25 - wqrhwp
+  - 🇫🇷 法国 (France) 26 - wqrhwp
+  - 🇫🇷 法国 (France) 27 - wqrhwp
+  - 🇫🇷 法国 (France) 28 - wqrhwp
+  - 🇫🇷 法国 (France) 29 - wqrhwp
+  - 🇫🇷 法国 (France) 30 - wqrhwp
+  - 🇫🇷 法国 (France) 31 - wqrhwp
+  - 🇫🇷 法国 (France) 32 - wqrhwp
+  - 🇫🇷 法国 (France) 33 - wqrhwp
+  - 🇫🇷 法国 (France) 34 - wqrhwp
 rules:
 - MATCH,PROXIES

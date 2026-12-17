@@ -6,18 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 CO 01 - wqrhwp",
-        "🇨🇴 CO 02 - wqrhwp",
-        "🇨🇴 CO 03 - wqrhwp"
+        "🇧🇩 BD 01 - wqrhwp",
+        "🇧🇩 BD 02 - wqrhwp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 CO 01 - wqrhwp",
-        "🇨🇴 CO 02 - wqrhwp",
-        "🇨🇴 CO 03 - wqrhwp"
+        "🇧🇩 BD 01 - wqrhwp",
+        "🇧🇩 BD 02 - wqrhwp"
       ],
       "url": "https://www.google.com/generate_204"
     },
