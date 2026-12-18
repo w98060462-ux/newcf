@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 02 - wqrhwp
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,15 +28,15 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 03 - wqrhwp
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 04 - wqrhwp
   type: vmess
   server: 147.136.86.6
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 06 - wqrhwp
   type: vmess
   server: 147.136.86.6
@@ -102,6 +102,39 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 10 - wqrhwp
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 11 - wqrhwp
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 12 - wqrhwp
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 proxy-groups:
 - name: PROXIES
@@ -117,6 +150,9 @@ proxy-groups:
   - 🇳🇵 NP 07 - wqrhwp
   - 🇳🇵 NP 08 - wqrhwp
   - 🇳🇵 NP 09 - wqrhwp
+  - 🇳🇵 NP 10 - wqrhwp
+  - 🇳🇵 NP 11 - wqrhwp
+  - 🇳🇵 NP 12 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,5 +167,8 @@ proxy-groups:
   - 🇳🇵 NP 07 - wqrhwp
   - 🇳🇵 NP 08 - wqrhwp
   - 🇳🇵 NP 09 - wqrhwp
+  - 🇳🇵 NP 10 - wqrhwp
+  - 🇳🇵 NP 11 - wqrhwp
+  - 🇳🇵 NP 12 - wqrhwp
 rules:
 - MATCH,PROXIES
