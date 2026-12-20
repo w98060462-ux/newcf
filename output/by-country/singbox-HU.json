@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - wqrhwp",
-        "🌐 其他地区 (Other) 02 - wqrhwp",
-        "🌐 其他地区 (Other) 03 - wqrhwp"
+        "🇭🇺 HU 01 - wqrhwp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - wqrhwp",
-        "🌐 其他地区 (Other) 02 - wqrhwp",
-        "🌐 其他地区 (Other) 03 - wqrhwp"
+        "🇭🇺 HU 01 - wqrhwp"
       ],
       "url": "https://www.google.com/generate_204"
     },
