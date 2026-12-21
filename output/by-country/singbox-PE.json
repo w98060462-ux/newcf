@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇪 PE 01 - wqrhwp"
+        "🇵🇪 PE 01 - wqrhwp",
+        "🇵🇪 PE 02 - wqrhwp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇪 PE 01 - wqrhwp"
+        "🇵🇪 PE 01 - wqrhwp",
+        "🇵🇪 PE 02 - wqrhwp"
       ],
       "url": "https://www.google.com/generate_204"
     },
