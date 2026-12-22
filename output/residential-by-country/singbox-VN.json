@@ -6,16 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇺 HU 01 - wqrhwp",
-        "🇭🇺 HU 02 - wqrhwp"
+        "🇻🇳 VN 01 (家宽) - wqrhwp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇺 HU 01 - wqrhwp",
-        "🇭🇺 HU 02 - wqrhwp"
+        "🇻🇳 VN 01 (家宽) - wqrhwp"
       ],
       "url": "https://www.google.com/generate_204"
     },
