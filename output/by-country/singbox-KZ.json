@@ -6,20 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 SC 01 - wqrhwp",
-        "🇸🇨 SC 02 - wqrhwp",
-        "🇸🇨 SC 03 - wqrhwp",
-        "🇸🇨 SC 04 - wqrhwp"
+        "🇰🇿 KZ 01 - wqrhwp",
+        "🇰🇿 KZ 02 - wqrhwp",
+        "🇰🇿 KZ 03 - wqrhwp",
+        "🇰🇿 KZ 04 - wqrhwp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 SC 01 - wqrhwp",
-        "🇸🇨 SC 02 - wqrhwp",
-        "🇸🇨 SC 03 - wqrhwp",
-        "🇸🇨 SC 04 - wqrhwp"
+        "🇰🇿 KZ 01 - wqrhwp",
+        "🇰🇿 KZ 02 - wqrhwp",
+        "🇰🇿 KZ 03 - wqrhwp",
+        "🇰🇿 KZ 04 - wqrhwp"
       ],
       "url": "https://www.google.com/generate_204"
     },
