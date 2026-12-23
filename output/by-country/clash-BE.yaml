@@ -5,75 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - wqrhwp
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇧🇪 BE 02 - wqrhwp
-  type: ss
-  server: 188.191.111.59
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 82.152.192.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.225
 - name: 🇧🇪 BE 03 - wqrhwp
-  type: vmess
-  server: 82.152.192.209
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.209
-- name: 🇧🇪 BE 04 - wqrhwp
-  type: vmess
-  server: 82.152.192.209
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.209
-- name: 🇧🇪 BE 05 - wqrhwp
-  type: vmess
-  server: 82.152.192.209
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.209
-- name: 🇧🇪 BE 06 - wqrhwp
-  type: vmess
-  server: 82.152.192.177
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 07 - wqrhwp
-  type: vmess
-  server: 188.191.111.58
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 188.191.111.58
-- name: 🇧🇪 BE 08 - wqrhwp
   type: vmess
   server: 82.152.192.79
   port: 1270
@@ -84,7 +37,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 09 - wqrhwp
+- name: 🇧🇪 BE 04 - wqrhwp
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 05 - wqrhwp
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 06 - wqrhwp
+  type: vmess
+  server: 82.152.192.209
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.209
+- name: 🇧🇪 BE 07 - wqrhwp
   type: vmess
   server: 188.191.111.38
   port: 1270
@@ -95,9 +81,104 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 08 - wqrhwp
+  type: vmess
+  server: 82.152.192.223
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 09 - wqrhwp
+  type: vmess
+  server: 188.191.111.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇧🇪 BE 10 - wqrhwp
   type: vmess
-  server: 188.191.111.28
+  server: 82.152.192.209
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.209
+- name: 🇧🇪 BE 11 - wqrhwp
+  type: vmess
+  server: 188.191.111.58
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 188.191.111.58
+- name: 🇧🇪 BE 12 - wqrhwp
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 13 - wqrhwp
+  type: vmess
+  server: 82.152.192.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 14 - wqrhwp
+  type: vmess
+  server: 82.152.192.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.217
+- name: 🇧🇪 BE 15 - wqrhwp
+  type: vmess
+  server: 82.152.192.45
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 16 - wqrhwp
+  type: vmess
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 17 - wqrhwp
+  type: vmess
+  server: 188.191.111.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -106,7 +187,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 11 - wqrhwp
+- name: 🇧🇪 BE 18 - wqrhwp
+  type: ss
+  server: 188.191.111.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 19 - wqrhwp
+  type: vmess
+  server: 188.191.111.26
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 20 - wqrhwp
   type: vmess
   server: 82.152.192.177
   port: 1270
@@ -117,6 +216,261 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.177
+- name: 🇧🇪 BE 21 - wqrhwp
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.161
+- name: 🇧🇪 BE 22 - wqrhwp
+  type: vmess
+  server: 82.152.192.209
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.209
+- name: 🇧🇪 BE 23 - wqrhwp
+  type: ss
+  server: 82.152.192.194
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 24 - wqrhwp
+  type: vmess
+  server: 188.191.111.58
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 25 - wqrhwp
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.118
+- name: 🇧🇪 BE 26 - wqrhwp
+  type: ss
+  server: 188.191.111.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 27 - wqrhwp
+  type: vmess
+  server: 82.152.192.92
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 28 - wqrhwp
+  type: vmess
+  server: 82.152.192.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.217
+- name: 🇧🇪 BE 29 - wqrhwp
+  type: vmess
+  server: 82.152.192.207
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 30 - wqrhwp
+  type: vmess
+  server: 82.152.192.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 31 - wqrhwp
+  type: vmess
+  server: 82.152.192.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 32 - wqrhwp
+  type: vmess
+  server: 188.191.111.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 33 - wqrhwp
+  type: ss
+  server: 82.152.192.60
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 34 - wqrhwp
+  type: ss
+  server: 82.152.192.95
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 35 - wqrhwp
+  type: vmess
+  server: 82.152.192.191
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 36 - wqrhwp
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.21
+- name: 🇧🇪 BE 37 - wqrhwp
+  type: vmess
+  server: 82.152.192.77
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 38 - wqrhwp
+  type: vmess
+  server: 188.191.111.16
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 39 - wqrhwp
+  type: vmess
+  server: 82.152.192.108
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 40 - wqrhwp
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.64
+- name: 🇧🇪 BE 41 - wqrhwp
+  type: vmess
+  server: 82.152.192.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.217
+- name: 🇧🇪 BE 42 - wqrhwp
+  type: vmess
+  server: 82.152.192.177
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.177
+- name: 🇧🇪 BE 43 - wqrhwp
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 44 - wqrhwp
+  type: ss
+  server: 188.191.111.49
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 45 - wqrhwp
+  type: vmess
+  server: 188.191.111.28
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -133,6 +487,40 @@ proxy-groups:
   - 🇧🇪 BE 09 - wqrhwp
   - 🇧🇪 BE 10 - wqrhwp
   - 🇧🇪 BE 11 - wqrhwp
+  - 🇧🇪 BE 12 - wqrhwp
+  - 🇧🇪 BE 13 - wqrhwp
+  - 🇧🇪 BE 14 - wqrhwp
+  - 🇧🇪 BE 15 - wqrhwp
+  - 🇧🇪 BE 16 - wqrhwp
+  - 🇧🇪 BE 17 - wqrhwp
+  - 🇧🇪 BE 18 - wqrhwp
+  - 🇧🇪 BE 19 - wqrhwp
+  - 🇧🇪 BE 20 - wqrhwp
+  - 🇧🇪 BE 21 - wqrhwp
+  - 🇧🇪 BE 22 - wqrhwp
+  - 🇧🇪 BE 23 - wqrhwp
+  - 🇧🇪 BE 24 - wqrhwp
+  - 🇧🇪 BE 25 - wqrhwp
+  - 🇧🇪 BE 26 - wqrhwp
+  - 🇧🇪 BE 27 - wqrhwp
+  - 🇧🇪 BE 28 - wqrhwp
+  - 🇧🇪 BE 29 - wqrhwp
+  - 🇧🇪 BE 30 - wqrhwp
+  - 🇧🇪 BE 31 - wqrhwp
+  - 🇧🇪 BE 32 - wqrhwp
+  - 🇧🇪 BE 33 - wqrhwp
+  - 🇧🇪 BE 34 - wqrhwp
+  - 🇧🇪 BE 35 - wqrhwp
+  - 🇧🇪 BE 36 - wqrhwp
+  - 🇧🇪 BE 37 - wqrhwp
+  - 🇧🇪 BE 38 - wqrhwp
+  - 🇧🇪 BE 39 - wqrhwp
+  - 🇧🇪 BE 40 - wqrhwp
+  - 🇧🇪 BE 41 - wqrhwp
+  - 🇧🇪 BE 42 - wqrhwp
+  - 🇧🇪 BE 43 - wqrhwp
+  - 🇧🇪 BE 44 - wqrhwp
+  - 🇧🇪 BE 45 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -149,5 +537,39 @@ proxy-groups:
   - 🇧🇪 BE 09 - wqrhwp
   - 🇧🇪 BE 10 - wqrhwp
   - 🇧🇪 BE 11 - wqrhwp
+  - 🇧🇪 BE 12 - wqrhwp
+  - 🇧🇪 BE 13 - wqrhwp
+  - 🇧🇪 BE 14 - wqrhwp
+  - 🇧🇪 BE 15 - wqrhwp
+  - 🇧🇪 BE 16 - wqrhwp
+  - 🇧🇪 BE 17 - wqrhwp
+  - 🇧🇪 BE 18 - wqrhwp
+  - 🇧🇪 BE 19 - wqrhwp
+  - 🇧🇪 BE 20 - wqrhwp
+  - 🇧🇪 BE 21 - wqrhwp
+  - 🇧🇪 BE 22 - wqrhwp
+  - 🇧🇪 BE 23 - wqrhwp
+  - 🇧🇪 BE 24 - wqrhwp
+  - 🇧🇪 BE 25 - wqrhwp
+  - 🇧🇪 BE 26 - wqrhwp
+  - 🇧🇪 BE 27 - wqrhwp
+  - 🇧🇪 BE 28 - wqrhwp
+  - 🇧🇪 BE 29 - wqrhwp
+  - 🇧🇪 BE 30 - wqrhwp
+  - 🇧🇪 BE 31 - wqrhwp
+  - 🇧🇪 BE 32 - wqrhwp
+  - 🇧🇪 BE 33 - wqrhwp
+  - 🇧🇪 BE 34 - wqrhwp
+  - 🇧🇪 BE 35 - wqrhwp
+  - 🇧🇪 BE 36 - wqrhwp
+  - 🇧🇪 BE 37 - wqrhwp
+  - 🇧🇪 BE 38 - wqrhwp
+  - 🇧🇪 BE 39 - wqrhwp
+  - 🇧🇪 BE 40 - wqrhwp
+  - 🇧🇪 BE 41 - wqrhwp
+  - 🇧🇪 BE 42 - wqrhwp
+  - 🇧🇪 BE 43 - wqrhwp
+  - 🇧🇪 BE 44 - wqrhwp
+  - 🇧🇪 BE 45 - wqrhwp
 rules:
 - MATCH,PROXIES

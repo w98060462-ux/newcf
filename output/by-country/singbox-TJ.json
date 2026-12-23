@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇯 TJ 01 - wqrhwp"
+        "🇹🇯 TJ 01 - wqrhwp",
+        "🇹🇯 TJ 02 - wqrhwp",
+        "🇹🇯 TJ 03 - wqrhwp",
+        "🇹🇯 TJ 04 - wqrhwp",
+        "🇹🇯 TJ 05 - wqrhwp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇯 TJ 01 - wqrhwp"
+        "🇹🇯 TJ 01 - wqrhwp",
+        "🇹🇯 TJ 02 - wqrhwp",
+        "🇹🇯 TJ 03 - wqrhwp",
+        "🇹🇯 TJ 04 - wqrhwp",
+        "🇹🇯 TJ 05 - wqrhwp"
       ],
       "url": "https://www.google.com/generate_204"
     },
