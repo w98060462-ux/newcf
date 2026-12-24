@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - wqrhwp
   type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 02 - wqrhwp
-  type: vmess
   server: 87.229.48.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -25,11 +14,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇮🇩 ID 03 - wqrhwp
+  servername: 87.229.48.8
+- name: 🇮🇩 ID 02 - wqrhwp
   type: vmess
   server: 87.229.48.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 03 - wqrhwp
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 04 - wqrhwp
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,15 +50,15 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 05 - wqrhwp
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 06 - wqrhwp
   type: vmess
   server: 87.229.48.8
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇮🇩 ID 07 - wqrhwp
   type: vmess
   server: 87.229.48.6
@@ -80,7 +80,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 08 - wqrhwp
   type: vmess
   server: 87.229.48.8
@@ -91,55 +91,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 09 - wqrhwp
   type: vmess
   server: 87.229.48.6
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 10 - wqrhwp
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 11 - wqrhwp
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 12 - wqrhwp
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 13 - wqrhwp
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -161,10 +117,6 @@ proxy-groups:
   - 🇮🇩 ID 07 - wqrhwp
   - 🇮🇩 ID 08 - wqrhwp
   - 🇮🇩 ID 09 - wqrhwp
-  - 🇮🇩 ID 10 - wqrhwp
-  - 🇮🇩 ID 11 - wqrhwp
-  - 🇮🇩 ID 12 - wqrhwp
-  - 🇮🇩 ID 13 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -179,9 +131,5 @@ proxy-groups:
   - 🇮🇩 ID 07 - wqrhwp
   - 🇮🇩 ID 08 - wqrhwp
   - 🇮🇩 ID 09 - wqrhwp
-  - 🇮🇩 ID 10 - wqrhwp
-  - 🇮🇩 ID 11 - wqrhwp
-  - 🇮🇩 ID 12 - wqrhwp
-  - 🇮🇩 ID 13 - wqrhwp
 rules:
 - MATCH,PROXIES
