@@ -6,26 +6,68 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - wqrhwp
   type: ss
-  server: 82.153.233.81
+  server: 79.127.184.89
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 02 - wqrhwp
   type: ss
-  server: 79.127.184.75
+  server: 178.83.209.171
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 03 - wqrhwp
   type: ss
-  server: 82.153.233.9
+  server: 23.166.88.7
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 04 - wqrhwp
+  type: ss
+  server: 82.153.233.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 05 - wqrhwp
+  type: ss
+  server: 82.153.233.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 06 - wqrhwp
+  type: ss
+  server: 149.50.214.4
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 07 - wqrhwp
+  type: ss
+  server: 82.153.233.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 08 - wqrhwp
+  type: ss
+  server: 79.127.184.118
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 09 - wqrhwp
+  type: ss
+  server: 79.127.184.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 10 - wqrhwp
   type: vmess
   server: 178.83.209.96
   port: 11371
@@ -35,96 +77,38 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇭 CH 05 - wqrhwp
-  type: vmess
-  server: 82.153.233.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 06 - wqrhwp
-  type: vmess
-  server: 178.83.209.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 07 - wqrhwp
-  type: vmess
-  server: 178.83.209.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 08 - wqrhwp
-  type: ss
-  server: 134.195.199.25
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 09 - wqrhwp
-  type: ss
-  server: 23.166.88.3
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 10 - wqrhwp
-  type: ss
-  server: 23.166.88.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: ''
 - name: 🇨🇭 CH 11 - wqrhwp
   type: ss
-  server: 82.153.233.45
+  server: 134.195.199.19
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 12 - wqrhwp
   type: ss
-  server: 23.166.88.207
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇨🇭 CH 13 - wqrhwp
+  type: ss
+  server: 178.83.209.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 13 - wqrhwp
-  type: vmess
-  server: 82.153.233.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇨🇭 CH 14 - wqrhwp
   type: ss
-  server: 79.127.184.112
+  server: 79.127.184.76
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 15 - wqrhwp
   type: ss
-  server: 186.190.215.177
+  server: 186.190.215.207
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -137,225 +121,212 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 17 - wqrhwp
-  type: vmess
-  server: 82.153.233.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 18 - wqrhwp
-  type: vmess
-  server: 82.153.233.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 19 - wqrhwp
-  type: vmess
-  server: 178.83.209.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 20 - wqrhwp
   type: ss
-  server: 186.190.215.60
+  server: 79.127.184.101
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 21 - wqrhwp
+- name: 🇨🇭 CH 18 - wqrhwp
   type: ss
   server: 79.127.184.82
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 22 - wqrhwp
-  type: ss
-  server: 79.127.184.78
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 23 - wqrhwp
-  type: ss
-  server: 186.190.215.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 24 - wqrhwp
-  type: vmess
-  server: 82.153.233.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 25 - wqrhwp
-  type: vmess
-  server: 82.153.233.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 26 - wqrhwp
-  type: vmess
-  server: 178.83.209.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 27 - wqrhwp
-  type: vmess
-  server: 82.153.233.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 28 - wqrhwp
-  type: ss
-  server: 82.153.233.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 29 - wqrhwp
-  type: ss
-  server: 178.83.209.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 30 - wqrhwp
-  type: vmess
-  server: 178.83.209.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.209.141
-- name: 🇨🇭 CH 31 - wqrhwp
+- name: 🇨🇭 CH 19 - wqrhwp
   type: ss
   server: 23.166.88.3
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇨🇭 CH 20 - wqrhwp
+  type: ss
+  server: 134.195.199.25
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 21 - wqrhwp
+  type: ss
+  server: 186.190.215.60
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 22 - wqrhwp
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 23 - wqrhwp
+  type: ss
+  server: 79.127.184.78
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 24 - wqrhwp
+  type: ss
+  server: 82.153.233.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 25 - wqrhwp
+  type: vless
+  server: 185.223.57.113
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+  servername: db66aft.ch1.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 26 - wqrhwp
+  type: ss
+  server: 186.190.215.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 27 - wqrhwp
+  type: ss
+  server: 23.166.88.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 28 - wqrhwp
+  type: ss
+  server: 186.190.215.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 29 - wqrhwp
+  type: ss
+  server: 186.190.215.124
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 30 - wqrhwp
+  type: ss
+  server: 79.127.184.78
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 31 - wqrhwp
+  type: ss
+  server: 23.166.88.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇭 CH 32 - wqrhwp
   type: ss
-  server: 23.166.88.7
+  server: 186.190.215.25
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 33 - wqrhwp
   type: ss
-  server: 82.153.233.72
+  server: 23.166.88.147
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 34 - wqrhwp
-  type: vmess
-  server: 82.153.233.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 35 - wqrhwp
-  type: vmess
-  server: 178.83.209.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 36 - wqrhwp
   type: ss
-  server: 134.195.199.19
+  server: 23.166.88.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 37 - wqrhwp
-  type: vmess
-  server: 178.83.209.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇨🇭 CH 35 - wqrhwp
+  type: ss
+  server: 79.127.184.116
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 36 - wqrhwp
+  type: vless
+  server: 79.182.72.14
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  reality-opts:
+    public-key: ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs
+  servername: db55a1t.ch3.dunmore.icu
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 37 - wqrhwp
+  type: ss
+  server: 79.127.184.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇭 CH 38 - wqrhwp
   type: ss
-  server: 178.83.209.171
+  server: 82.153.233.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 39 - wqrhwp
   type: ss
-  server: 79.127.184.118
+  server: 178.83.209.135
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 40 - wqrhwp
   type: ss
-  server: 79.127.184.110
+  server: 178.94.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 41 - wqrhwp
   type: ss
-  server: 23.166.88.147
+  server: 79.127.184.112
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 42 - wqrhwp
+  type: ss
+  server: 79.127.184.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 43 - wqrhwp
+  type: ss
+  server: 79.127.184.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 44 - wqrhwp
+  type: ss
+  server: 149.50.214.2
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 45 - wqrhwp
   type: vmess
   server: 82.153.233.51
   port: 11371
@@ -366,31 +337,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇨🇭 CH 43 - wqrhwp
-  type: vmess
-  server: 178.83.209.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 44 - wqrhwp
-  type: ss
-  server: 79.127.184.116
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 45 - wqrhwp
-  type: ss
-  server: 186.190.215.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇨🇭 CH 46 - wqrhwp
   type: ss
   server: 149.50.214.5
@@ -400,172 +346,11 @@ proxies:
   udp: true
 - name: 🇨🇭 CH 47 - wqrhwp
   type: ss
-  server: 178.83.209.135
+  server: 23.166.88.74
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 48 - wqrhwp
-  type: vmess
-  server: 178.83.209.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 49 - wqrhwp
-  type: ss
-  server: 23.166.88.113
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 50 - wqrhwp
-  type: vmess
-  server: 82.153.233.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 51 - wqrhwp
-  type: ss
-  server: 79.127.184.76
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 52 - wqrhwp
-  type: ss
-  server: 79.127.184.101
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 53 - wqrhwp
-  type: ss
-  server: 79.127.184.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 54 - wqrhwp
-  type: ss
-  server: 186.190.215.25
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 55 - wqrhwp
-  type: ss
-  server: 23.166.88.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 56 - wqrhwp
-  type: vmess
-  server: 82.153.233.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 57 - wqrhwp
-  type: ss
-  server: 186.190.215.124
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 58 - wqrhwp
-  type: vmess
-  server: 178.83.209.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 59 - wqrhwp
-  type: ss
-  server: 79.127.184.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 60 - wqrhwp
-  type: vmess
-  server: 178.83.209.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.209.114
-- name: 🇨🇭 CH 61 - wqrhwp
-  type: ss
-  server: 23.166.88.89
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 62 - wqrhwp
-  type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-- name: 🇨🇭 CH 63 - wqrhwp
-  type: vmess
-  server: 178.83.209.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 64 - wqrhwp
-  type: ss
-  server: 23.166.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 65 - wqrhwp
-  type: ss
-  server: 23.166.88.174
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 66 - wqrhwp
-  type: vmess
-  server: 178.83.209.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -618,25 +403,6 @@ proxy-groups:
   - 🇨🇭 CH 45 - wqrhwp
   - 🇨🇭 CH 46 - wqrhwp
   - 🇨🇭 CH 47 - wqrhwp
-  - 🇨🇭 CH 48 - wqrhwp
-  - 🇨🇭 CH 49 - wqrhwp
-  - 🇨🇭 CH 50 - wqrhwp
-  - 🇨🇭 CH 51 - wqrhwp
-  - 🇨🇭 CH 52 - wqrhwp
-  - 🇨🇭 CH 53 - wqrhwp
-  - 🇨🇭 CH 54 - wqrhwp
-  - 🇨🇭 CH 55 - wqrhwp
-  - 🇨🇭 CH 56 - wqrhwp
-  - 🇨🇭 CH 57 - wqrhwp
-  - 🇨🇭 CH 58 - wqrhwp
-  - 🇨🇭 CH 59 - wqrhwp
-  - 🇨🇭 CH 60 - wqrhwp
-  - 🇨🇭 CH 61 - wqrhwp
-  - 🇨🇭 CH 62 - wqrhwp
-  - 🇨🇭 CH 63 - wqrhwp
-  - 🇨🇭 CH 64 - wqrhwp
-  - 🇨🇭 CH 65 - wqrhwp
-  - 🇨🇭 CH 66 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -689,24 +455,5 @@ proxy-groups:
   - 🇨🇭 CH 45 - wqrhwp
   - 🇨🇭 CH 46 - wqrhwp
   - 🇨🇭 CH 47 - wqrhwp
-  - 🇨🇭 CH 48 - wqrhwp
-  - 🇨🇭 CH 49 - wqrhwp
-  - 🇨🇭 CH 50 - wqrhwp
-  - 🇨🇭 CH 51 - wqrhwp
-  - 🇨🇭 CH 52 - wqrhwp
-  - 🇨🇭 CH 53 - wqrhwp
-  - 🇨🇭 CH 54 - wqrhwp
-  - 🇨🇭 CH 55 - wqrhwp
-  - 🇨🇭 CH 56 - wqrhwp
-  - 🇨🇭 CH 57 - wqrhwp
-  - 🇨🇭 CH 58 - wqrhwp
-  - 🇨🇭 CH 59 - wqrhwp
-  - 🇨🇭 CH 60 - wqrhwp
-  - 🇨🇭 CH 61 - wqrhwp
-  - 🇨🇭 CH 62 - wqrhwp
-  - 🇨🇭 CH 63 - wqrhwp
-  - 🇨🇭 CH 64 - wqrhwp
-  - 🇨🇭 CH 65 - wqrhwp
-  - 🇨🇭 CH 66 - wqrhwp
 rules:
 - MATCH,PROXIES

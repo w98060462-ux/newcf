@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 02 - wqrhwp
   type: vmess
-  server: 155.117.141.6
+  server: 155.117.141.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,7 +28,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 03 - wqrhwp
   type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,17 +39,6 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 04 - wqrhwp
   type: vmess
-  server: 155.117.141.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 05 - wqrhwp
-  type: vmess
   server: 155.117.141.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -58,8 +47,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 06 - wqrhwp
+  servername: None
+- name: 🇮🇳 印度 (India) 05 - wqrhwp
   type: vmess
   server: 155.117.141.15
   port: 11371
@@ -70,10 +59,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 07 - wqrhwp
+- name: 🇮🇳 印度 (India) 06 - wqrhwp
   type: vmess
   server: 155.117.141.17
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇳 印度 (India) 07 - wqrhwp
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -91,14 +91,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇳 印度 (India) 09 - wqrhwp
-  type: ss
-  server: 155.117.141.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 155.117.141.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇳 印度 (India) 10 - wqrhwp
   type: vmess
   server: 155.117.141.17
@@ -112,7 +116,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 11 - wqrhwp
   type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -122,9 +126,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇳 印度 (India) 12 - wqrhwp
+  type: ss
+  server: 155.117.141.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇳 印度 (India) 13 - wqrhwp
   type: vmess
-  server: 155.117.141.6
-  port: 11371
+  server: 155.117.141.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -132,18 +143,19 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇳 印度 (India) 13 - wqrhwp
-  type: vmess
-  server: 155.117.141.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇮🇳 印度 (India) 14 - wqrhwp
+  type: vless
+  server: 178.212.35.198
+  port: 443
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 14 - wqrhwp
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 15 - wqrhwp
   type: vmess
   server: 155.117.141.8
   port: 1270
@@ -154,21 +166,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇳 印度 (India) 15 - wqrhwp
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇮🇳 印度 (India) 16 - wqrhwp
   type: vmess
-  server: 155.117.141.17
-  port: 1270
+  server: 155.117.141.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -186,17 +187,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇮🇳 印度 (India) 18 - wqrhwp
-  type: ss
-  server: 155.117.141.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: in.smrtai.top
+  port: 443
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 19 - wqrhwp
   type: vmess
-  server: 155.117.141.6
+  server: 155.117.141.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -206,15 +212,19 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇳 印度 (India) 20 - wqrhwp
-  type: ss
-  server: 155.117.141.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 21 - wqrhwp
   type: vmess
-  server: 155.117.141.8
+  server: 155.117.141.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -222,18 +232,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 22 - wqrhwp
-  type: vmess
-  server: 155.117.141.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -260,7 +259,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 19 - wqrhwp
   - 🇮🇳 印度 (India) 20 - wqrhwp
   - 🇮🇳 印度 (India) 21 - wqrhwp
-  - 🇮🇳 印度 (India) 22 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -287,6 +285,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 19 - wqrhwp
   - 🇮🇳 印度 (India) 20 - wqrhwp
   - 🇮🇳 印度 (India) 21 - wqrhwp
-  - 🇮🇳 印度 (India) 22 - wqrhwp
 rules:
 - MATCH,PROXIES
