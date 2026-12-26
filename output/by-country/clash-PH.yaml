@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - wqrhwp
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇭 PH 02 - wqrhwp
   type: vmess
   server: 217.119.143.8
@@ -25,18 +25,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 03 - wqrhwp
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 04 - wqrhwp
   type: vmess
   server: 217.119.143.8
@@ -49,6 +49,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇵🇭 PH 05 - wqrhwp
+  type: ss
+  server: 217.119.143.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇭 PH 06 - wqrhwp
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -59,21 +66,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 06 - wqrhwp
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇵🇭 PH 07 - wqrhwp
-  type: ss
-  server: 217.119.143.11
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇭 PH 08 - wqrhwp
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -84,18 +77,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 09 - wqrhwp
+- name: 🇵🇭 PH 08 - wqrhwp
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇵🇭 PH 10 - wqrhwp
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 09 - wqrhwp
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -120,7 +113,6 @@ proxy-groups:
   - 🇵🇭 PH 07 - wqrhwp
   - 🇵🇭 PH 08 - wqrhwp
   - 🇵🇭 PH 09 - wqrhwp
-  - 🇵🇭 PH 10 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -135,6 +127,5 @@ proxy-groups:
   - 🇵🇭 PH 07 - wqrhwp
   - 🇵🇭 PH 08 - wqrhwp
   - 🇵🇭 PH 09 - wqrhwp
-  - 🇵🇭 PH 10 - wqrhwp
 rules:
 - MATCH,PROXIES
