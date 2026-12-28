@@ -5,250 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - wqrhwp
-  type: vmess
-  server: 151.244.213.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.35
-- name: 🇧🇷 BR 02 - wqrhwp
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 03 - wqrhwp
-  type: ss
-  server: 151.244.213.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 04 - wqrhwp
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 05 - wqrhwp
-  type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.60
-- name: 🇧🇷 BR 06 - wqrhwp
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇧🇷 BR 07 - wqrhwp
-  type: vmess
-  server: 151.244.213.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.35
-- name: 🇧🇷 BR 08 - wqrhwp
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 09 - wqrhwp
-  type: vmess
-  server: 151.244.213.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.53
-- name: 🇧🇷 BR 10 - wqrhwp
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇧🇷 BR 11 - wqrhwp
-  type: vmess
-  server: 151.244.213.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.6
-- name: 🇧🇷 BR 12 - wqrhwp
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.33
-- name: 🇧🇷 BR 13 - wqrhwp
-  type: vmess
-  server: 151.244.213.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.53
-- name: 🇧🇷 BR 14 - wqrhwp
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇧🇷 BR 15 - wqrhwp
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 16 - wqrhwp
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 17 - wqrhwp
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 18 - wqrhwp
-  type: vmess
-  server: 151.244.213.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.62
-- name: 🇧🇷 BR 19 - wqrhwp
   type: ss
   server: 151.244.213.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 20 - wqrhwp
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇧🇷 BR 21 - wqrhwp
-  type: vmess
-  server: 151.244.213.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 22 - wqrhwp
-  type: vmess
-  server: 151.244.213.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.44
-- name: 🇧🇷 BR 23 - wqrhwp
-  type: vmess
-  server: 151.244.213.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.44
-- name: 🇧🇷 BR 24 - wqrhwp
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇧🇷 BR 25 - wqrhwp
+- name: 🇧🇷 BR 02 - wqrhwp
   type: vmess
   server: 151.245.115.8
   port: 1270
@@ -259,9 +22,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.245.115.8
-- name: 🇧🇷 BR 26 - wqrhwp
+- name: 🇧🇷 BR 03 - wqrhwp
+  type: ss
+  server: 151.244.213.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 04 - wqrhwp
   type: vmess
-  server: 151.244.213.42
+  server: 151.244.213.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -269,11 +39,40 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇧🇷 BR 27 - wqrhwp
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 05 - wqrhwp
   type: vmess
-  server: 151.244.213.42
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.53
+- name: 🇧🇷 BR 06 - wqrhwp
+  type: vmess
+  server: 151.244.213.24
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 07 - wqrhwp
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 08 - wqrhwp
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -281,43 +80,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 28 - wqrhwp
-  type: ss
-  server: 151.244.213.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 29 - wqrhwp
-  type: vmess
-  server: 151.244.213.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.6
-- name: 🇧🇷 BR 30 - wqrhwp
+- name: 🇧🇷 BR 09 - wqrhwp
   type: ss
   server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 31 - wqrhwp
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇧🇷 BR 10 - wqrhwp
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 32 - wqrhwp
+- name: 🇧🇷 BR 11 - wqrhwp
   type: ss
   server: 103.14.27.239
   port: 19999
@@ -340,27 +117,6 @@ proxy-groups:
   - 🇧🇷 BR 09 - wqrhwp
   - 🇧🇷 BR 10 - wqrhwp
   - 🇧🇷 BR 11 - wqrhwp
-  - 🇧🇷 BR 12 - wqrhwp
-  - 🇧🇷 BR 13 - wqrhwp
-  - 🇧🇷 BR 14 - wqrhwp
-  - 🇧🇷 BR 15 - wqrhwp
-  - 🇧🇷 BR 16 - wqrhwp
-  - 🇧🇷 BR 17 - wqrhwp
-  - 🇧🇷 BR 18 - wqrhwp
-  - 🇧🇷 BR 19 - wqrhwp
-  - 🇧🇷 BR 20 - wqrhwp
-  - 🇧🇷 BR 21 - wqrhwp
-  - 🇧🇷 BR 22 - wqrhwp
-  - 🇧🇷 BR 23 - wqrhwp
-  - 🇧🇷 BR 24 - wqrhwp
-  - 🇧🇷 BR 25 - wqrhwp
-  - 🇧🇷 BR 26 - wqrhwp
-  - 🇧🇷 BR 27 - wqrhwp
-  - 🇧🇷 BR 28 - wqrhwp
-  - 🇧🇷 BR 29 - wqrhwp
-  - 🇧🇷 BR 30 - wqrhwp
-  - 🇧🇷 BR 31 - wqrhwp
-  - 🇧🇷 BR 32 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -377,26 +133,5 @@ proxy-groups:
   - 🇧🇷 BR 09 - wqrhwp
   - 🇧🇷 BR 10 - wqrhwp
   - 🇧🇷 BR 11 - wqrhwp
-  - 🇧🇷 BR 12 - wqrhwp
-  - 🇧🇷 BR 13 - wqrhwp
-  - 🇧🇷 BR 14 - wqrhwp
-  - 🇧🇷 BR 15 - wqrhwp
-  - 🇧🇷 BR 16 - wqrhwp
-  - 🇧🇷 BR 17 - wqrhwp
-  - 🇧🇷 BR 18 - wqrhwp
-  - 🇧🇷 BR 19 - wqrhwp
-  - 🇧🇷 BR 20 - wqrhwp
-  - 🇧🇷 BR 21 - wqrhwp
-  - 🇧🇷 BR 22 - wqrhwp
-  - 🇧🇷 BR 23 - wqrhwp
-  - 🇧🇷 BR 24 - wqrhwp
-  - 🇧🇷 BR 25 - wqrhwp
-  - 🇧🇷 BR 26 - wqrhwp
-  - 🇧🇷 BR 27 - wqrhwp
-  - 🇧🇷 BR 28 - wqrhwp
-  - 🇧🇷 BR 29 - wqrhwp
-  - 🇧🇷 BR 30 - wqrhwp
-  - 🇧🇷 BR 31 - wqrhwp
-  - 🇧🇷 BR 32 - wqrhwp
 rules:
 - MATCH,PROXIES
