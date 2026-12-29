@@ -18,19 +18,21 @@ proxies:
     headers:
       Host: 168.110.215.172
 - name: 🇮🇩 ID 02 - wqrhwp
-  type: vmess
-  server: 87.229.48.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 168.110.215.172
+  port: 8443
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 168.110.215.172
 - name: 🇮🇩 ID 03 - wqrhwp
   type: vmess
-  server: 87.229.48.17
+  server: 87.229.48.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -38,7 +40,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 04 - wqrhwp
   type: vmess
   server: 87.229.48.6
@@ -52,28 +54,6 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 05 - wqrhwp
   type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 06 - wqrhwp
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 07 - wqrhwp
-  type: vmess
   server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -83,29 +63,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇩 ID 08 - wqrhwp
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 09 - wqrhwp
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 10 - wqrhwp
+- name: 🇮🇩 ID 06 - wqrhwp
   type: vless
   server: 168.110.215.172
   port: 8443
@@ -118,20 +76,7 @@ proxies:
     path: /
     headers:
       Host: 168.110.215.172
-- name: 🇮🇩 ID 11 - wqrhwp
-  type: vless
-  server: 168.110.215.172
-  port: 8443
-  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 168.110.215.172
-- name: 🇮🇩 ID 12 - wqrhwp
+- name: 🇮🇩 ID 07 - wqrhwp
   type: vmess
   server: 87.229.48.15
   port: 11371
@@ -142,14 +87,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 13 - wqrhwp
-  type: ss
-  server: 87.229.48.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇩 ID 08 - wqrhwp
+  type: vmess
+  server: 87.229.48.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇮🇩 ID 14 - wqrhwp
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 09 - wqrhwp
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 10 - wqrhwp
   type: vmess
   server: 87.229.48.8
   port: 1270
@@ -159,11 +119,51 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇮🇩 ID 15 - wqrhwp
+  servername: ''
+- name: 🇮🇩 ID 11 - wqrhwp
+  type: ss
+  server: 87.229.48.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇩 ID 12 - wqrhwp
   type: vmess
   server: 87.229.48.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 13 - wqrhwp
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 14 - wqrhwp
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 15 - wqrhwp
+  type: vmess
+  server: 87.229.48.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -173,7 +173,7 @@ proxies:
   servername: ''
 - name: 🇮🇩 ID 16 - wqrhwp
   type: vmess
-  server: 87.229.48.6
+  server: 87.229.48.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -181,7 +181,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 17 - wqrhwp
   type: vmess
   server: 87.229.48.8
@@ -194,15 +194,8 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇩 ID 18 - wqrhwp
-  type: ss
-  server: 87.229.48.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇩 ID 19 - wqrhwp
   type: vmess
-  server: 87.229.48.17
+  server: 87.229.48.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -210,10 +203,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.229.48.17
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 19 - wqrhwp
+  type: vmess
+  server: 87.229.48.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇩 ID 20 - wqrhwp
   type: vmess
-  server: 87.229.48.17
+  server: 87.229.48.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0

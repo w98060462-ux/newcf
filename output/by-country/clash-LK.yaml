@@ -28,25 +28,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇱🇰 LK 03 - wqrhwp
   type: vmess
-  server: 95.134.118.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇰 LK 04 - wqrhwp
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 05 - wqrhwp
-  type: vmess
-  server: 95.134.118.15
+  server: 95.134.118.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -55,7 +37,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 06 - wqrhwp
+- name: 🇱🇰 LK 04 - wqrhwp
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇰 LK 05 - wqrhwp
   type: vmess
   server: 95.134.118.8
   port: 1270
@@ -66,9 +55,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇰 LK 06 - wqrhwp
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 07 - wqrhwp
   type: vmess
-  server: 95.134.118.8
+  server: 95.134.118.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -98,7 +98,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇰 LK 10 - wqrhwp
   type: vmess
   server: 95.134.118.8
@@ -109,11 +109,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 95.134.118.8
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 11 - wqrhwp
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇰 LK 12 - wqrhwp
   type: vmess
-  server: 95.134.118.17
-  port: 1270
+  server: 158.173.246.98
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -121,13 +128,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 12 - wqrhwp
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇱🇰 LK 13 - wqrhwp
   type: vmess
   server: 95.134.118.8
@@ -141,7 +141,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 14 - wqrhwp
   type: vmess
-  server: 95.134.118.6
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -154,6 +154,17 @@ proxies:
   type: vmess
   server: 95.134.118.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 16 - wqrhwp
+  type: vmess
+  server: 95.134.118.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -181,6 +192,7 @@ proxy-groups:
   - 🇱🇰 LK 13 - wqrhwp
   - 🇱🇰 LK 14 - wqrhwp
   - 🇱🇰 LK 15 - wqrhwp
+  - 🇱🇰 LK 16 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -201,5 +213,6 @@ proxy-groups:
   - 🇱🇰 LK 13 - wqrhwp
   - 🇱🇰 LK 14 - wqrhwp
   - 🇱🇰 LK 15 - wqrhwp
+  - 🇱🇰 LK 16 - wqrhwp
 rules:
 - MATCH,PROXIES
