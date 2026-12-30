@@ -5,27 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - wqrhwp
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 TH 02 - wqrhwp
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇭 TH 03 - wqrhwp
   type: vmess
   server: 82.110.49.6
@@ -52,17 +54,6 @@ proxies:
       Host: d37bawnvqx75hf.cloudfront.net
 - name: 🇹🇭 TH 05 - wqrhwp
   type: vmess
-  server: 82.110.49.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇹🇭 TH 06 - wqrhwp
-  type: vmess
   server: 82.110.49.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -72,30 +63,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇹🇭 TH 07 - wqrhwp
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 08 - wqrhwp
-  type: vless
-  server: 119.59.98.52
-  port: 443
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇹🇭 TH 09 - wqrhwp
+- name: 🇹🇭 TH 06 - wqrhwp
   type: vless
   server: 119.59.98.52
   port: 443
@@ -107,7 +75,76 @@ proxies:
     public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇹🇭 TH 07 - wqrhwp
+  type: vless
+  server: 119.59.98.52
+  port: 443
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇹🇭 TH 08 - wqrhwp
+  type: vmess
+  server: 82.110.49.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇹🇭 TH 09 - wqrhwp
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇭 TH 10 - wqrhwp
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 11 - wqrhwp
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 12 - wqrhwp
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 13 - wqrhwp
   type: vmess
   server: 8.213.195.38
   port: 31674
@@ -122,30 +159,6 @@ proxies:
     path: /111
     headers:
       Host: None
-- name: 🇹🇭 TH 11 - wqrhwp
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 12 - wqrhwp
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -163,6 +176,7 @@ proxy-groups:
   - 🇹🇭 TH 10 - wqrhwp
   - 🇹🇭 TH 11 - wqrhwp
   - 🇹🇭 TH 12 - wqrhwp
+  - 🇹🇭 TH 13 - wqrhwp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -180,5 +194,6 @@ proxy-groups:
   - 🇹🇭 TH 10 - wqrhwp
   - 🇹🇭 TH 11 - wqrhwp
   - 🇹🇭 TH 12 - wqrhwp
+  - 🇹🇭 TH 13 - wqrhwp
 rules:
 - MATCH,PROXIES
