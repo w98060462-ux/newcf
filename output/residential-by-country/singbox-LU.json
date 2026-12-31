@@ -6,14 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇲 AM 01 - wqrhwp"
+        "🇱🇺 LU 01 (家宽) - wqrhwp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇲 AM 01 - wqrhwp"
+        "🇱🇺 LU 01 (家宽) - wqrhwp"
       ],
       "url": "https://www.google.com/generate_204"
     },
